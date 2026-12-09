@@ -9,3 +9,4 @@
 
 ### * Validação com Bean Validation - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%206/demo-park-api)
 
+### * Tratamento de Exceções com RestControllerAdvice - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%207) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%207/demo-park-api)	
