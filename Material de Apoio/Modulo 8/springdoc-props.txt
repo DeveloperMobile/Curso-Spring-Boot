@@ -1,0 +1,12 @@
+# Springdoc OpenApi 3.1 & Swagger 3
+springdoc.swagger-ui.path=/docs-park.html
+springdoc.api-docs.path=/docs-park
+springdoc.packagesToScan=com.mballem.demoparkapi.web.controller
+
+A propriedade:
+
+springdoc.packages-to-scan
+
+Use em substituição da 'springdoc.packagesToScan' caso está gere algum erro.
+ 
+Pode funcionar para algumas versões do Spring Boot com Spring Doc.
