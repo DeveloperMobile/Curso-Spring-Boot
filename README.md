@@ -14,3 +14,5 @@
 ### * Documentação com SpringDoc OpenAPI 3.1 e Swagger 3 - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%208) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%208/demo-park-api)	
 
 ### * Camada de Testes - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%209) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%209/demo-park-api)	
+
+### * Sistema de Autenticação com Spring Security e JWT - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2010) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2010/demo-park-api)	
