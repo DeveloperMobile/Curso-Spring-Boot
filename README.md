@@ -18,3 +18,5 @@
 ### * Sistema de Autenticação com Spring Security e JWT - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2010) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2010/demo-park-api)	
 
 ### * Sistema de permissões de acessos para recursos de usuários - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2011) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2011/demo-park-api)
+
+### * Refatoração dos testes para uso de autenticação e permissões de acessos - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2012/demo-park-api)
