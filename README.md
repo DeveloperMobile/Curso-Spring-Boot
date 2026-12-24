@@ -22,3 +22,5 @@
 ### * Refatoração dos testes para uso de autenticação e permissões de acessos - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2012/demo-park-api)
 
 ### * Documentar e testar o sistema de autenticação - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2013/demo-park-api)
+
+### * Recursos de Clientes - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2014/demo-park-api)
