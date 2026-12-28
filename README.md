@@ -24,3 +24,5 @@
 ### * Documentar e testar o sistema de autenticação - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2013/demo-park-api)
 
 ### * Recursos de Clientes - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2014/demo-park-api)
+
+### * Recursos de Vagas - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2015/demo-park-api)
