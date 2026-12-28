@@ -26,3 +26,5 @@
 ### * Recursos de Clientes - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2014/demo-park-api)
 
 ### * Recursos de Vagas - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2015/demo-park-api)
+
+### * Recurso de Estacionamentos - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2016) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2016/demo-park-api)
