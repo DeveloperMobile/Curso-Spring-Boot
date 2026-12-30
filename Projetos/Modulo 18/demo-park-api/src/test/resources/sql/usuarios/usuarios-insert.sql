@@ -1,0 +1,3 @@
+insert into USUARIOS (id, username, password, role) values (100, 'ana@email.com', '$2a$12$FU9UtzP9tjLZr7IUAg9Uj.t2AyZ4hhx/Yiy6.pyIqN7H92RXafnBO', 'ROLE_ADMIN');
+insert into USUARIOS (id, username, password, role) values (101, 'bia@email.com', '$2a$12$FU9UtzP9tjLZr7IUAg9Uj.t2AyZ4hhx/Yiy6.pyIqN7H92RXafnBO', 'ROLE_CLIENTE');
+insert into USUARIOS (id, username, password, role) values (102, 'bob@email.com', '$2a$12$FU9UtzP9tjLZr7IUAg9Uj.t2AyZ4hhx/Yiy6.pyIqN7H92RXafnBO', 'ROLE_CLIENTE');
