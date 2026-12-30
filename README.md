@@ -30,3 +30,5 @@
 ### * Recurso de Estacionamentos - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2016) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2016/demo-park-api)
 
 ### * Relatórios com JasperReports e JasperSoftStudio - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2017) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2017/demo-park-api)
+
+### * Internacionalização de Mensagens - [Material de Apoio](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Material%20de%20Apoio/Modulo%2018) - [Projetos](https://github.com/DeveloperMobile/Curso-Spring-Boot/tree/main/Projetos/Modulo%2018/demo-park-api)
